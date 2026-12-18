@@ -1,0 +1,67 @@
+[check_stages]
+end_steps = [1, 2, 3, 4]
+initial_lr = 0.0001
+lr_factor = 0.5
+momentum = 0.9
+seed = 42
+
+[check_pseudo]
+checkpoint_interval = 40
+size = 384
+batch_size = 4
+seed = 42
+end_steps.yolo11n = [240, 360, 480, 481]
+end_steps.faster = [80, 120, 160, 161]
+initial_lr = 0.001
+lr_factor = 0.5
+bn_batches = 32
+val_batches = 32
+thresholds = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+
+[check_restart]
+size = 320
+batch_size = 2
+seed = 42
+end_steps = [2, 3, 4, 5]
+initial_lr = 0.0001
+lr_factor = 0.5
+checkpoint_interval = 2
+
+[smoke]
+seed = 42
+size = 320
+batch_size = 4
+labeled = 64
+unlabeled = 128
+val = 48
+end_steps.yolo11n = [96, 144, 176, 208]
+teacher_step.yolo11n = 192
+end_steps.faster = [48, 72, 88, 104]
+teacher_step.faster = 96
+threshold.yolo11n = 0.2
+threshold.faster = 0.1
+initial_lr = 0.001
+lr_factor = 0.5
+checkpoint_interval = 32
+bn_batches = 16
+
+# Full series: step counts refer to optimizer updates.
+[full]
+seed = 42
+size = 640
+batch_size = 16
+end_steps.yolo11n = [520, 1300, 2600, 5200]
+end_steps.faster = [520, 1300, 2600, 5200]
+# Reserve the final quarter for mixed batches in runs 04 and 08.
+teacher_step.yolo11n = 3900
+teacher_step.faster = 3900
+threshold.yolo11n = 0.2
+threshold.faster = 0.4
+thresholds = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+initial_lr = 0.001
+lr_factor = 0.5
+checkpoint_interval = 100
+validation_interval = 520
+bn_batches = 0
+warmup = 3
+benchmark_steps = 10
