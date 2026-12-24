@@ -6,18 +6,59 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from analyze import bootstrap, predictions, usage
+from analyze import (
+    Prediction,
+    bootstrap,
+    diagnose,
+    majority,
+    predictions,
+    usage,
+)
 from cascade import combine, selected
 from corpus import annotate
-from experiment import groups
+from experiment import groups, new_models, variants
 from ner import RESULTS, Counts, Sample, load_samples, locate, score
 from polza import NANO, Client, read_log, request_data
-from prompts import decode, example, numbered
+from prompts import decode, example, model_input, numbered
 
 
 class BenchmarkTests(unittest.TestCase):
     def setUp(self) -> None:
         self.rows = load_samples()
+
+    def test_equal_task_and_blind_hints(self) -> None:
+        _, prompt, size = variants(self.rows)["mini"]
+        row = Sample("x", "test", "Седа Куру Кван.", ())
+        for tag, (_, system, batch) in new_models().items():
+            self.assertEqual((system, batch), (prompt, size))
+            text = model_input(tag, [row])
+            if tag == "mini_hints":
+                self.assertIn('[1, "TITLE", "Седа"]', text)
+            else:
+                self.assertEqual(text, numbered([row]))
+
+    def test_vote(self) -> None:
+        row = Sample("x", "test", "Седа Куру Кван.", ())
+        a = ("TITLE", "Седа")
+        b = ("PER", "Куру Кван")
+        c = ("LOC", "Неизвестный")
+        ballots = [
+            Prediction([a, a, b, c]),
+            Prediction([a, b, c]),
+            Prediction([b, c]),
+            Prediction([]),
+            Prediction([]),
+        ]
+        self.assertEqual(majority(row, ballots).entities, [b])
+
+    def test_missed_mentions(self) -> None:
+        gold = (("TITLE", "Седа"), ("PER", "Куру Кван"), ("LOC", "Трейт"))
+        row = Sample("x", "test", "Седа Куру Кван покинул Трейт.", gold)
+        pred = {"x": Prediction([("PER", "Седа"), ("PER", "Куру")])}
+        result = diagnose([row], pred, {"x": Prediction([])})
+        self.assertEqual(result["wrong_type"], 1)
+        self.assertEqual(result["boundary"], 1)
+        self.assertEqual(result["missing"], 1)
 
     def test_splits(self) -> None:
         subsets = [groups(self.rows, s) for s in ("train", "dev", "test")]
@@ -155,6 +196,27 @@ class BenchmarkTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     client.complete("changed", NANO, "A", "B")
                 conn.return_value.request.assert_not_called()
+
+    def test_strong_models(self) -> None:
+        calls = read_log(RESULTS / "calls.jsonl")
+        test = [r for r in self.rows if r.split == "test"]
+        dictionary = predictions("dictionary", self.rows, [])
+        for tag, (model, _, _) in new_models().items():
+            with self.subTest(method=tag):
+                subset = [c for c in calls if c["name"].startswith(tag + "/")]
+                responses = [c for c in subset if c["status"] == 200]
+                self.assertEqual(len(responses), 12)
+                self.assertEqual({c["model"] for c in responses}, {model})
+                pred = predictions(tag, self.rows, subset)
+                self.assertEqual(set(pred), {r.id for r in test})
+                missed = sum(score(r, pred[r.id].entities).fn for r in test)
+                errors = diagnose(test, pred, dictionary)
+                self.assertEqual(
+                    missed,
+                    errors["wrong_type"]
+                    + errors["boundary"]
+                    + errors["missing"],
+                )
 
 
 if __name__ == "__main__":

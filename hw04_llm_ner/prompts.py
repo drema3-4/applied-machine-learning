@@ -4,6 +4,7 @@ import json
 import re
 from collections.abc import Sequence
 
+from corpus import annotate
 from ner import Pair, Sample
 
 EN = (
@@ -55,6 +56,22 @@ SHORT = (
 
 def numbered(batch: Sequence[Sample]) -> str:
     return "\n".join(f"{i}. {row.text}" for i, row in enumerate(batch, 1))
+
+
+def model_input(tag: str, batch: Sequence[Sample]) -> str:
+    text = numbered(batch)
+    if tag != "mini_hints":
+        return text
+    hints = [
+        [i, label, row.text[a:b]]
+        for i, row in enumerate(batch, 1)
+        for label, a, b in annotate(row.text)
+    ]
+    return (
+        text + "\nAutomatic dictionary suggestions (may be wrong or "
+        "incomplete). Verify, correct and supplement them:\n"
+        + json.dumps(hints, ensure_ascii=False)
+    )
 
 
 def example(rows: list[Sample]) -> str:

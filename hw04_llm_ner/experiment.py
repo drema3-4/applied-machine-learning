@@ -15,7 +15,18 @@ from gepa.adapters.default_adapter.default_adapter import (
 
 from cascade import run_cascade
 from ner import ROOT, Counts, Sample, load_samples, score
-from polza import MINI, NANO, QWEN, Client
+from polza import (
+    ASTRA,
+    GEMINI,
+    GPT,
+    MAX,
+    MINI,
+    NANO,
+    QWEN,
+    REASONING,
+    SONNET,
+    Client,
+)
 from prompts import (
     COMPACT,
     EN,
@@ -26,10 +37,27 @@ from prompts import (
     SHORT,
     decode,
     example,
+    model_input,
     numbered,
 )
 
 BATCH = 4
+EXTRA = {
+    "gpt41": GPT,
+    "astra": ASTRA,
+    "sonnet": SONNET,
+    "qwen4": MAX,
+    "gemini": GEMINI,
+    "mini_hints": MINI,
+}
+
+
+def new_models() -> dict[str, tuple[str, str, int]]:
+    return {tag: (model, EN + FORMAT, BATCH) for tag, model in EXTRA.items()}
+
+
+def token_cap(model: str) -> int:
+    return 2048 if model in REASONING else 512
 
 
 def groups(
@@ -70,7 +98,8 @@ def run_test(
                     f"{tag}/{index}",
                     model,
                     prompt,
-                    numbered(block[j : j + size]),
+                    model_input(tag, block[j : j + size]),
+                    token_cap(model),
                 )
 
 
@@ -155,7 +184,17 @@ def best_prompt(directory: Path) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "stage", choices=["base", "tune", "gepa", "early", "late", "cascade"]
+        "stage",
+        choices=[
+            "base",
+            "tune",
+            "gepa",
+            "early",
+            "late",
+            "cascade",
+            "strong",
+            *EXTRA,
+        ],
     )
     parser.add_argument("--limit", type=float, required=True)
     parser.add_argument("--env", type=Path, default=ROOT / ".env")
@@ -166,6 +205,10 @@ def main() -> None:
     rows = load_samples()
     if args.stage == "base":
         run_test(client, rows, variants(rows))
+    elif args.stage == "strong":
+        run_test(client, rows, new_models())
+    elif args.stage in EXTRA:
+        run_test(client, rows, {args.stage: new_models()[args.stage]})
     elif args.stage == "cascade":
         run_cascade(client, rows)
     elif args.stage == "tune":

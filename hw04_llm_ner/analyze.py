@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 import random
+from collections import Counter
 from dataclasses import asdict, dataclass
 from math import ceil
 from pathlib import Path
@@ -11,7 +12,15 @@ from statistics import median
 
 from cascade import combine, selected
 from chart import render
-from experiment import BATCH, best_prompt, groups, variants
+from experiment import (
+    BATCH,
+    EXTRA,
+    best_prompt,
+    groups,
+    new_models,
+    token_cap,
+    variants,
+)
 from ner import (
     LABELS,
     RESULTS,
@@ -20,17 +29,12 @@ from ner import (
     Pair,
     Sample,
     load_samples,
+    locate,
     score,
 )
-from polza import MINI, NANO, QWEN, read_log, request_data
-from prompts import decode, numbered
+from polza import NANO, RATES, read_log, request_data
+from prompts import decode, model_input
 
-# Snapshot of top_provider.pricing in RUB per million tokens, 2026-12-24.
-RATES = {
-    NANO: (12.37294, 49.49176),
-    MINI: (49.49176, 197.96704),
-    QWEN: (11.135646, 37.11882),
-}
 TAGS = [
     "legacy",
     "dictionary",
@@ -48,13 +52,33 @@ TAGS = [
     "cascade",
     "early",
     "late",
+    *EXTRA,
+    "vote",
 ]
+VOTERS = tuple(tag for tag in EXTRA if tag != "mini_hints")
 
 
 @dataclass
 class Prediction:
     entities: list[Pair]
     malformed: int = 0
+
+
+def majority(row: Sample, ballots: list[Prediction]) -> Prediction:
+    """Count each exact mention at most once per model."""
+    votes: Counter[Pair] = Counter()
+    for ballot in ballots:
+        votes.update(set(ballot.entities))
+    chosen = []
+    for pair, count in votes.items():
+        if count <= len(ballots) // 2:
+            continue
+        try:
+            _, start, _ = locate(row.text, *pair)
+        except ValueError:
+            continue
+        chosen.append((start, pair))
+    return Prediction([pair for _, pair in sorted(chosen)])
 
 
 def predictions(
@@ -81,7 +105,7 @@ def predictions(
     by_name = {c["name"]: c["output"] for c in calls if "output" in c}
     if len(by_name) != sum("output" in c for c in calls):
         raise ValueError(f"Duplicated predictions for {tag}")
-    configs = variants(rows)
+    configs = variants(rows) | new_models()
     configs.update(
         early=configs["en"], late=configs["en"], cascade=configs["qwen"]
     )
@@ -92,10 +116,10 @@ def predictions(
     found = {}
     for i, batch in enumerate(batches):
         name = f"{tag}/{i}"
-        if (
-            hashes[name]
-            != request_data(name, model, prompt, numbered(batch))[1]
-        ):
+        _, expected = request_data(
+            name, model, prompt, model_input(tag, batch), token_cap(model)
+        )
+        if hashes[name] != expected:
             raise ValueError(f"Stale response: {name}")
         values, bad = decode(
             by_name[name], len(batch), tag == "compact", repair
@@ -131,6 +155,7 @@ def usage(calls: list[dict]) -> dict:
         p95=seconds[ceil(0.95 * len(seconds)) - 1] if calls else "",
         input=tokens_in,
         output=tokens_out,
+        reasoning=sum(c.get("reasoning") or 0 for c in calls),
         tokens=tokens_in + tokens_out,
         rub=round(total, 8),
         catalogue=round(catalogue, 8),
@@ -145,6 +170,42 @@ def metrics(total: Counts) -> dict:
         "recall": round(total.recall, 5),
         "f1": round(total.f1, 5),
     }
+
+
+def diagnose(
+    test: list[Sample],
+    pred: dict[str, Prediction],
+    dictionary: dict[str, Prediction],
+) -> dict[str, int]:
+    """Partition missed gold mentions without relaxing the scorer."""
+    wrong_type = boundary = missing = uncovered_hits = empty_fp = 0
+    for row in test:
+        pairs = pred[row.id].entities
+        if not row.entities:
+            empty_fp += bool(pairs)
+        spans = []
+        for pair in pairs:
+            try:
+                spans.append(locate(row.text, *pair))
+            except ValueError:
+                continue
+        for gold in row.entities:
+            _, a, b = locate(row.text, *gold)
+            if gold in pairs:
+                uncovered_hits += gold not in dictionary[row.id].entities
+            elif any((a, b) == (x, y) for _, x, y in spans):
+                wrong_type += 1
+            elif any(a < y and x < b for _, x, y in spans):
+                boundary += 1
+            else:
+                missing += 1
+    return dict(
+        wrong_type=wrong_type,
+        boundary=boundary,
+        missing=missing,
+        uncovered_hits=uncovered_hits,
+        empty_fp=empty_fp,
+    )
 
 
 def bootstrap(values: list[Counts], base: list[Counts]) -> tuple[float, float]:
@@ -176,10 +237,15 @@ def evaluate(
     directory: Path = RESULTS,
 ) -> None:
     calls = read_log(directory / "calls.jsonl")
+    if not calls:
+        raise ValueError(f"No API log found in {directory}")
     test = [r for r in rows if r.split == "test"]
     summaries = []
     classes = []
     details = []
+    errors = []
+    dictionary = predictions("dictionary", rows, [])
+    ballots = []
     blocks = {}
     for tag in TAGS:
         subset = [
@@ -187,14 +253,25 @@ def evaluate(
             for c in calls
             if c["name"].startswith(tag.removesuffix("_repaired") + "/")
         ]
-        if not subset and tag == "late":
+        if not subset and tag not in {"legacy", "dictionary", "vote"}:
             continue
-        try:
-            pred = predictions(tag, rows, subset, directory)
-        except KeyError:
-            if partial:
+        if tag == "vote":
+            if len(ballots) != len(VOTERS):
                 continue
-            raise
+            pred = {
+                row.id: majority(row, [b[row.id] for b in ballots])
+                for row in test
+            }
+            subset = [c for c in calls if c["name"].split("/")[0] in VOTERS]
+        else:
+            try:
+                pred = predictions(tag, rows, subset, directory)
+            except KeyError:
+                if partial:
+                    continue
+                raise
+            if tag in VOTERS:
+                ballots.append(pred)
         counts = []
         for row in test:
             p = pred[row.id]
@@ -220,6 +297,7 @@ def evaluate(
             )
             classes.append(dict(method=tag, label=label, **metrics(by_class)))
         stats = usage(subset)
+        errors.append(dict(method=tag, **diagnose(test, pred, dictionary)))
         summaries.append(
             dict(
                 method=tag,
@@ -230,9 +308,16 @@ def evaluate(
         )
     for summary in summaries:
         tag = summary["method"]
-        if "en" in blocks:
-            lo, hi = bootstrap(blocks[tag], blocks["en"])
-            summary.update(delta_low=lo, delta_high=hi)
+        for baseline, prefix in (
+            ("en", "delta"),
+            ("mini", "vs_mini"),
+            ("dictionary", "vs_dictionary"),
+        ):
+            if baseline not in blocks:
+                continue
+            lo, hi = bootstrap(blocks[tag], blocks[baseline])
+            summary[prefix + "_low"] = lo
+            summary[prefix + "_high"] = hi
         print(
             tag,
             summary["f1"],
@@ -243,10 +328,12 @@ def evaluate(
     out.mkdir(exist_ok=True, parents=True)
     save_csv(out / "metrics.csv", summaries)
     save_csv(out / "classes.csv", classes)
+    save_csv(out / "errors.csv", errors)
     (out / "predictions.jsonl").write_text(
         "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in details),
         encoding="utf8",
     )
+    extension = [c for c in calls if c["name"].split("/")[0] in EXTRA]
     costs = [
         dict(stage=s, **usage(subset))
         for s, subset in [
@@ -256,8 +343,14 @@ def evaluate(
             ),
             (
                 "evaluation",
-                [c for c in calls if not c["name"].startswith("tune/")],
+                [
+                    c
+                    for c in calls
+                    if not c["name"].startswith("tune/")
+                    and c["name"].split("/")[0] not in EXTRA
+                ],
             ),
+            ("strong", extension),
             ("total", calls),
         ]
     ]

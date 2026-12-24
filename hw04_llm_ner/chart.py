@@ -5,6 +5,13 @@ from html import escape
 from pathlib import Path
 
 TITLES = {
+    "vote": "Голосование 3 из 5",
+    "astra": "GPT-6.3 Astra",
+    "gpt41": "GPT-4.1",
+    "gemini": "Gemini 3.1 Pro Preview",
+    "qwen4": "Qwen4 Max",
+    "sonnet": "Claude Sonnet 5.6",
+    "mini_hints": "Mini + словарь",
     "dictionary": "Словарь",
     "cascade": "Словарь + Qwen",
     "mini": "GPT-4.1 Mini",
