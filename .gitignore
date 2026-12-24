@@ -43,3 +43,6 @@ wandb/
 *.zip
 *.tar
 *.tar.gz
+
+# Local embeddings for HW 3
+/hw03_quantization/newsgroups_minilm.npz

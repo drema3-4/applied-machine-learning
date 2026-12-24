@@ -5,3 +5,6 @@ LICENSE text eol=lf
 *.md text eol=lf
 *.py text eol=lf
 *.sh text eol=lf
+
+# Matplotlib ends SVG path coordinates with a space before each line break.
+hw01_drone_detection/results/*.svg whitespace=-blank-at-eol
