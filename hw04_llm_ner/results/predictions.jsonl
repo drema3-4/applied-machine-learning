@@ -1,0 +1,1104 @@
+{"method": "legacy", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "25673.0", "entities": [["PER", "Мидик"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "22165.2", "entities": [["RACE", "Эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "17623.0", "entities": [["LOC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "legacy", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "legacy", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "legacy", "id": "22403.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "27193.0", "entities": [["PER", "Трулла"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "18725.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "17115.5", "entities": [["PER", "Бурука"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "legacy", "id": "16095.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "18507.0", "entities": [["LOC", "Трейта"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "18713.0", "entities": [["PER", "Брис"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "16803.3", "entities": [["RACE", "имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "legacy", "id": "19839.5", "entities": [["PER", "Куру Кван"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "16923.0", "entities": [["LOC", "Предел Фентов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "14767.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "14763.2", "entities": [["RACE", "эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "legacy", "id": "18509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "20949.3", "entities": [["LOC", "Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "legacy", "id": "21149.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "legacy", "id": "21539.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "19289.1", "entities": [["PER", "Морох Неват"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "13595.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "21273.1", "entities": [["LOC", "Летера"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "legacy", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "dictionary", "id": "22403.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "dictionary", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "17115.5", "entities": [["PER", "Бурука"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "dictionary", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "Трейта"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "20949.3", "entities": [["MAGIC", "магия"], ["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "dictionary", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "ru", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "ru", "id": "22165.2", "entities": [["MAGIC", "заклинаниями"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "ru", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "ru", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "ru", "id": "12385.3", "entities": [["LOC", "Обители Льда"], ["RACE", "яггутам"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "ru", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "ru", "id": "22403.0", "entities": [["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "ru", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "ru", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "16095.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "ru", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "ru", "id": "25919.0", "entities": [["LOC", "перед главным входом в Вечный дом"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "ru", "id": "18507.0", "entities": [["TITLE", "Седа"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "ru", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"], ["RACE", "багровых"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "ru", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "ru", "id": "17509.1", "entities": [["RACE", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "ru", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "ru", "id": "21221.0", "entities": [["LOC", "Летераса"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "ru", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "ru", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "ru", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "ru", "id": "16803.3", "entities": [["PER", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "ru", "id": "19839.5", "entities": [["TITLE", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "ru", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "ru", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "ru", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "ru", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "ru", "id": "14767.4", "entities": [["PER", "аквиторов"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "ru", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "ru", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "17243.1", "entities": [["", ""]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "ru", "id": "25381.0", "entities": [["", ""]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "ru", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "ru", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "ru", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "ru", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "ru", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "ru", "id": "21149.1", "entities": [["TITLE", "финадд"], ["PER", "дшеков"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "ru", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "ru", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["MAGIC", "кровавой жиже"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "ru", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "ru", "id": "21273.1", "entities": [["LOC", "Обители"], ["PER", "Летера"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "ru", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "single", "id": "19901.5", "entities": [["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "single", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "22165.2", "entities": [["TITLE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "20945.1", "entities": [["PER", "тисте эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "single", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "single", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "single", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "single", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "single", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "19367.2", "entities": [["LOC", "летерийских солдат"], ["LOC", "поля битвы"]], "bad": 0, "tp": 0, "fp": 2, "fn": 0}
+{"method": "single", "id": "25919.0", "entities": [["LOC", "Вечный дом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "single", "id": "18507.0", "entities": [["TITLE", "Седа"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "single", "id": "20101.0", "entities": [["PER", "Рулад"], ["LOC", "Удинааса"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "single", "id": "17509.1", "entities": [["TITLE", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "single", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "21221.0", "entities": [["LOC", "Летераса"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "single", "id": "15099.2", "entities": [["TITLE", "предстоящая война"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "single", "id": "23705.1", "entities": [["PER", "Странника"], ["PER", "Летер"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "13599.0", "entities": [["TITLE", "Пернатую Ведьму"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "single", "id": "16803.3", "entities": [["TITLE", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "single", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "single", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "single", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "single", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "single", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "26465.2", "entities": [["TITLE", "королева"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "single", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "single", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "19847.0", "entities": [["PER", "Удинаас"], ["PER", "Трейт"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "single", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "single", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "single", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "single", "id": "21149.1", "entities": [["PER", "финадд"], ["RACE", "дикарей"], ["LOC", "ледяных пустошей"]], "bad": 0, "tp": 0, "fp": 3, "fn": 2}
+{"method": "single", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "single", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["RACE", "нога"], ["MAGIC", "кровавая жижа"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 2, "fn": 0}
+{"method": "single", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "single", "id": "21273.1", "entities": [["LOC", "Летера"], ["LOC", "Обители"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "single", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "en", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "en", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "en", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "en", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "en", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "en", "id": "12385.3", "entities": [["LOC", "Обители Льда"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "en", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "en", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "en", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "en", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "en", "id": "17115.5", "entities": [["PER", "Бледного Бурука"], ["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "en", "id": "16095.1", "entities": [["PER", "Женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "en", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "en", "id": "25919.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "en", "id": "18507.0", "entities": [["TITLE", "Седа"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "en", "id": "20101.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "en", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "en", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "en", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "en", "id": "21221.0", "entities": [["PER", "армии эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "en", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "en", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "en", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "en", "id": "16803.3", "entities": [["PER", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "en", "id": "19839.5", "entities": [["TITLE", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "en", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "en", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "en", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "en", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "en", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "en", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "en", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "en", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "en", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "en", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "en", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "en", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "en", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "en", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "en", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "en", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "en", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "en", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей с ледяных пустошей – дшеков"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "en", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "en", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["MAGIC", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "en", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "en", "id": "21273.1", "entities": [["LOC", "Обители"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "en", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "pony", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "pony", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "pony", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "pony", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "12385.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "pony", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "pony", "id": "22403.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "pony", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["LOC", "Трулла"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "pony", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "pony", "id": "17115.5", "entities": [["TITLE", "Бледного Бурука"], ["PERSON", "Бледного Бурука"]], "bad": 0, "tp": 0, "fp": 2, "fn": 1}
+{"method": "pony", "id": "16095.1", "entities": [["TITLE", "женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "pony", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "pony", "id": "25919.0", "entities": [["LOC", "Вечный дом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "pony", "id": "18507.0", "entities": [["TITLE", "Седа"], ["RACE", "демон"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "pony", "id": "20101.0", "entities": [["PERSON", "Рулад"], ["PERSON", "Удинас"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "pony", "id": "27055.3", "entities": [["PERSON", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "pony", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "pony", "id": "18713.0", "entities": [["TITLE", "дядюшка"], ["PERSON", "Брис"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "pony", "id": "21221.0", "entities": [["PERSON", "эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "pony", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "pony", "id": "23705.1", "entities": [["PERSON", "Странник"], ["PERSON", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "pony", "id": "13599.0", "entities": [["PERSON", "Сэрен"], ["PERSON", "Пернатая Ведьма"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "pony", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "pony", "id": "19839.5", "entities": [["TITLE", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "pony", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "pony", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "pony", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "pony", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "pony", "id": "14767.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "pony", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "20585.0", "entities": [["PERSON", "Маэль"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "pony", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "pony", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "19847.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "pony", "id": "24215.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "pony", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "pony", "id": "16169.0", "entities": [["TITLE", "император"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "pony", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "pony", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "pony", "id": "21149.1", "entities": [["RACE", "дшеков"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "pony", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "pony", "id": "19289.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "pony", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "pony", "id": "21273.1", "entities": [["LOC", "Обители"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "pony", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "short", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "short", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "short", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "short", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "short", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "short", "id": "12385.3", "entities": [["LOC", "Обители Льда"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "short", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "27193.0", "entities": [["PER", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "short", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "short", "id": "16095.1", "entities": [["PER", "Женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "short", "id": "25919.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "short", "id": "18507.0", "entities": [["PER", "Седа"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "20101.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "short", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "short", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "short", "id": "18713.0", "entities": [["PER", "дядюшка Брис"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "21221.0", "entities": [["LOC", "Летераса"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "short", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "short", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "short", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "short", "id": "16803.3", "entities": [["PER", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "19839.5", "entities": [["PER", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "19699.2", "entities": [["PER", "Летерийцы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "short", "id": "23871.1", "entities": [["PER", "Купеческий батальон"], ["PER", "батальон Рубак"], ["PER", "батальон Змеиных Ремней"], ["PER", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "short", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "short", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "short", "id": "14767.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "short", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "short", "id": "16899.0", "entities": [["O", "Финадд"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "20585.0", "entities": [["O", "Маэль"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "17243.1", "entities": [["O", "Вымерли"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "short", "id": "25381.0", "entities": [["O", "Колдовство"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "short", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "short", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "short", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "short", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "21149.1", "entities": [["RACE", "дшеков"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "short", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "short", "id": "19289.1", "entities": [["LOC", "Морох Неват"], ["LOC", "кровавая жижа"], ["TITLE", "финадда"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "short", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "short", "id": "21273.1", "entities": [["LOC", "Обители"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "short", "id": "21573.0", "entities": [["PER", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "compact", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "compact", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "22165.2", "entities": [["PER", "Эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "compact", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "20945.1", "entities": [["PER", "тисте эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "compact", "id": "22403.0", "entities": [["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "compact", "id": "27193.0", "entities": [["PER", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "17115.5", "entities": [["PER", "Бледного Бурука"], ["PER", "Бурука"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "compact", "id": "16095.1", "entities": [["PER", "женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "19367.2", "entities": [["LOC", "летерийских солдат"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "compact", "id": "25919.0", "entities": [["TITLE", "Император"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухта Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "20101.0", "entities": [["PER", "Удинас"], ["RACE", "багровых"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "compact", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "compact", "id": "17509.1", "entities": [["RACE", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "compact", "id": "18713.0", "entities": [["TITLE", "дядюшка"], ["PER", "Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "21221.0", "entities": [["LOC", "Летераса"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "compact", "id": "15099.2", "entities": [["PER", "предстоящая война"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "compact", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "compact", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "16803.3", "entities": [["PER", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "compact", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "compact", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "compact", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "compact", "id": "21723.4", "entities": [["PER", "не указано"], ["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "compact", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "compact", "id": "14767.4", "entities": [["PER", "аквиторов"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "26465.2", "entities": [["PER", "королева"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "compact", "id": "16899.0", "entities": [["PER", "Финадд"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "compact", "id": "17243.1", "entities": [["PER", "предки"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "compact", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "compact", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "compact", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "compact", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "compact", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "compact", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "compact", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей с ледяных пустошей"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "compact", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "compact", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["LOC", "паху"], ["MAGIC", "финадда"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "compact", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "compact", "id": "21273.1", "entities": [["PER", "Летер"], ["LOC", "Обители"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "compact", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "few", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "few", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "few", "id": "27193.0", "entities": [], "bad": 1, "tp": 0, "fp": 1, "fn": 2}
+{"method": "few", "id": "18725.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "17115.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "16095.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "19367.2", "entities": [], "bad": 1, "tp": 0, "fp": 1, "fn": 0}
+{"method": "few", "id": "25919.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "18507.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "20101.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "few", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few", "id": "18713.0", "entities": [["PER", "дядюшка Брис"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "few", "id": "21221.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few", "id": "23705.1", "entities": [["PER", "Странник"], ["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few", "id": "16803.3", "entities": [["MAGIC", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few", "id": "19839.5", "entities": [], "bad": 1, "tp": 0, "fp": 1, "fn": 2}
+{"method": "few", "id": "19699.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "16923.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "14767.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few", "id": "19847.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "few", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "few", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few", "id": "20949.3", "entities": [["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "few", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей"], ["LOC", "ледяных пустошей"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 2, "fn": 0}
+{"method": "few", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["RACE", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"], ["MAGIC", "Обитель"]], "bad": 0, "tp": 0, "fp": 2, "fn": 1}
+{"method": "few", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "few", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few_repaired", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few_repaired", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "few_repaired", "id": "27193.0", "entities": [["PER", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "17115.5", "entities": [["PER", "Бледный Бурук"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "16095.1", "entities": [["PER", "Женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "19367.2", "entities": [["LOC", "летерийских"], ["RACE", "солдат"]], "bad": 0, "tp": 0, "fp": 2, "fn": 0}
+{"method": "few_repaired", "id": "25919.0", "entities": [["PER", "Император"], ["TITLE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "few_repaired", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "20101.0", "entities": [["PER", "Рулад"], ["RACE", "Удинааса"], ["MAGIC", "жуткий взгляд"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "few_repaired", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "18713.0", "entities": [["PER", "дядюшка Брис"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "few_repaired", "id": "21221.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few_repaired", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "23705.1", "entities": [["PER", "Странник"], ["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "16803.3", "entities": [["MAGIC", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "19839.5", "entities": [["PER", "Седа Куру Кван"], ["TITLE", "Седа"], ["MAGIC", "чудовищной мощью"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "few_repaired", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "17091.1", "entities": [["TITLE", "наживку"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "few_repaired", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "few_repaired", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "16923.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few_repaired", "id": "14767.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "19847.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "few_repaired", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "few_repaired", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "20949.3", "entities": [["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "few_repaired", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей"], ["LOC", "ледяных пустошей"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 2, "fn": 0}
+{"method": "few_repaired", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["RACE", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "few_repaired", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"], ["MAGIC", "Обитель"]], "bad": 0, "tp": 0, "fp": 2, "fn": 1}
+{"method": "few_repaired", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "few_repaired", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "25673.0", "entities": [["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "gepa", "id": "22165.2", "entities": [["RACE", "эду́р"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "gepa", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "gepa", "id": "27193.0", "entities": [["PER", "Аквитор"], ["LOC", "Трулла"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "gepa", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "19367.2", "entities": [["LOC", "летерийских солдат"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "gepa", "id": "25919.0", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "18507.0", "entities": [["TITLE", "Седа"], ["PER", "демоне"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "gepa", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "23705.1", "entities": [["PER", "Странник"], ["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "13599.0", "entities": [["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "16803.3", "entities": [["MAGIC", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "19839.5", "entities": [["PER", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "gepa", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "17091.1", "entities": [["", ""]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "gepa", "id": "23871.1", "entities": [["LOC", "Купеческий батальон"], ["LOC", "батальон Рубак"], ["LOC", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "gepa", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "gepa", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "gepa", "id": "21149.1", "entities": [["RACE", "дшеков"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "gepa", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["MAGIC", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "gepa", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gepa", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "19901.5", "entities": [["LOC", "Летер"], ["LOC", "империя"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летериец"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "22165.2", "entities": [["RACE", "Эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "qwen", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "qwen", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "qwen", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулл"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "17115.5", "entities": [["PER", "Бледного Бурука"], ["PER", "того, который повесился"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "25919.0", "entities": [["LOC", "Вечный дом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "qwen", "id": "18507.0", "entities": [["TITLE", "Седа"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "qwen", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летерас"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "17509.1", "entities": [["PER", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "21221.0", "entities": [["LOC", "Летерас"], ["LOC", "эдур"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "qwen", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "qwen", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "19839.5", "entities": [["MAGIC", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "qwen", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "17091.1", "entities": [["PER", "наживка"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "qwen", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "qwen", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "26465.2", "entities": [["PER", "королева"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "19847.0", "entities": [["PER", "Трейт"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "qwen", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"], ["RACE", "тенями"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "qwen", "id": "16169.0", "entities": [["PER", "Ханнан Мосаг"], ["PER", "император"]], "bad": 0, "tp": 0, "fp": 2, "fn": 1}
+{"method": "qwen", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "20949.3", "entities": [["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "qwen", "id": "21149.1", "entities": [["RACE", "дшеков"], ["TITLE", "финадд"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["MAGIC", "финадд"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "21273.1", "entities": [["LOC", "Летер"], ["MAGIC", "Обители"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "mini", "id": "25673.0", "entities": [["RACE", "летериец"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "mini", "id": "22165.2", "entities": [["MAGIC", "заклинаниями"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "mini", "id": "17623.0", "entities": [["LOC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "12385.3", "entities": [["RACE", "яггутам"], ["LOC", "Обители Льда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "mini", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "19367.2", "entities": [["RACE", "летерийских солдат"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini", "id": "25919.0", "entities": [["TITLE", "Император"], ["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "mini", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "17509.1", "entities": [["PER", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini", "id": "18713.0", "entities": [["TITLE", "Седа"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "mini", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini", "id": "23871.1", "entities": [["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "16923.0", "entities": [["TITLE", "атри-преда"], ["LOC", "Предел Фентов"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "14767.4", "entities": [["TITLE", "аквиторов"], ["LOC", "местностью"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "mini", "id": "26465.2", "entities": [["TITLE", "королева"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "19847.0", "entities": [["PER", "Удинаас"], ["PER", "Трейт"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini", "id": "16169.0", "entities": [["PER", "Ханнан Мосаг"], ["TITLE", "императором"]], "bad": 0, "tp": 0, "fp": 2, "fn": 1}
+{"method": "mini", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "mini", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "mini", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["MAGIC", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "mini", "id": "21273.1", "entities": [["LOC", "Летера"], ["LOC", "Обители"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "cascade", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "21173.3", "entities": [["LOC", "крепости Бранс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "cascade", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "cascade", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "17115.5", "entities": [["PER", "Бурука"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "cascade", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "Трейта"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "cascade", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "20949.3", "entities": [["MAGIC", "магия"], ["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "cascade", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "early", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "early", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "early", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "early", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "early", "id": "12385.3", "entities": [["LOC", "Обители Льда"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "early", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "early", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "early", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "early", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "early", "id": "17115.5", "entities": [["PER", "Бледного Бурука"], ["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "early", "id": "16095.1", "entities": [["PER", "Женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "early", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "25919.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "early", "id": "18507.0", "entities": [["TITLE", "Седа"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "early", "id": "20101.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "early", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "early", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "early", "id": "21221.0", "entities": [["PER", "армии эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "early", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "early", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "early", "id": "16803.3", "entities": [["PER", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "early", "id": "19839.5", "entities": [["TITLE", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "early", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "early", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "early", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "early", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "early", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "early", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "early", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "early", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "early", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "early", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "early", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "early", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "early", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "early", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "early", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "early", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей с ледяных пустошей"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "early", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "early", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["RACE", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "early", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "early", "id": "21273.1", "entities": [["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "early", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "19901.5", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "late", "id": "25673.0", "entities": [["PER", "Мидик"], ["PER", "летерийца"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "22165.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "late", "id": "17623.0", "entities": [["PER", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "20945.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "late", "id": "12385.3", "entities": [["LOC", "Обители Льда"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "late", "id": "21173.3", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 2}
+{"method": "late", "id": "22403.0", "entities": [["LOC", "реки Моховой"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "late", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "late", "id": "18725.2", "entities": [["LOC", "Обители Смерти"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "late", "id": "17115.5", "entities": [["PER", "Бледного Бурука"], ["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "late", "id": "16095.1", "entities": [["PER", "Женщины"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "late", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "25919.0", "entities": [["LOC", "Вечный дом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "late", "id": "18507.0", "entities": [["TITLE", "Седа"], ["RACE", "демон"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "20101.0", "entities": [["PER", "Рулад"], ["RACE", "Удинас"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "late", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "21221.0", "entities": [["PER", "армии эдур"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "late", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "23705.1", "entities": [["PER", "Странник"], ["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 2, "fn": 2}
+{"method": "late", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатая Ведьма"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "16803.3", "entities": [["PER", "т’лан имассы"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "late", "id": "19839.5", "entities": [["TITLE", "Седа Куру Кван"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "late", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "late", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "23871.1", "entities": [["TITLE", "Купеческий батальон"], ["TITLE", "батальон Рубак"], ["TITLE", "батальон Змеиных Ремней"], ["TITLE", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 4, "fn": 0}
+{"method": "late", "id": "21723.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "late", "id": "16923.0", "entities": [["TITLE", "атри-преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "late", "id": "14767.4", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "late", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "16899.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "late", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "late", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "late", "id": "25381.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "late", "id": "19847.0", "entities": [["PER", "Удинаас"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "late", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "late", "id": "14763.2", "entities": [["MAGIC", "магией"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "late", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["PER", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "late", "id": "18509.1", "entities": [["LOC", "Седанс"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "late", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "late", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дикарей с ледяных пустошей"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "late", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "late", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["RACE", "финадда"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "late", "id": "13595.0", "entities": [["LOC", "Обитель Дракона"]], "bad": 0, "tp": 0, "fp": 1, "fn": 1}
+{"method": "late", "id": "21273.1", "entities": [["PER", "Летер"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "late", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "17623.0", "entities": [["LOC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gpt41", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "12385.3", "entities": [["LOC", "Обители Льда"], ["RACE", "яггутам"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gpt41", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "gpt41", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "16095.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 1}
+{"method": "gpt41", "id": "19367.2", "entities": [["RACE", "летерийских солдат"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "gpt41", "id": "25919.0", "entities": [["TITLE", "Император"], ["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "gpt41", "id": "18507.0", "entities": [["TITLE", "Седа"], ["MAGIC", "демоне"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "gpt41", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "17509.1", "entities": [["MAGIC", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "gpt41", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "23871.1", "entities": [["LOC", "батальон Рубак"], ["LOC", "батальон Змеиных Ремней"], ["LOC", "Королевский батальон"]], "bad": 0, "tp": 0, "fp": 3, "fn": 0}
+{"method": "gpt41", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "26465.2", "entities": [["TITLE", "королева"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "gpt41", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "19847.0", "entities": [["PER", "Удинаас"], ["PER", "Трейт"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gpt41", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["TITLE", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "gpt41", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "20949.3", "entities": [["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 1, "fp": 0, "fn": 1}
+{"method": "gpt41", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gpt41", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "astra", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "astra", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "astra", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "19847.0", "entities": [["PER", "Удинаас"], ["PER", "Трейт"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "astra", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "astra", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "astra", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "astra", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "sonnet", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "sonnet", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "20949.3", "entities": [["MAGIC", "магия"], ["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "sonnet", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen4", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "qwen4", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "20949.3", "entities": [["MAGIC", "магия"], ["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "qwen4", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gemini", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "gemini", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "20949.3", "entities": [["MAGIC", "магия"], ["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "gemini", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"], ["LOC", "дрешском доке"]], "bad": 0, "tp": 1, "fp": 2, "fn": 1}
+{"method": "mini_hints", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "19367.2", "entities": [["RACE", "летерийских солдат"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini_hints", "id": "25919.0", "entities": [["TITLE", "Император"], ["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 1, "fn": 0}
+{"method": "mini_hints", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini_hints", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "17509.1", "entities": [["MAGIC", "боги"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini_hints", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "дядюшка Брис"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "mini_hints", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "23871.1", "entities": [["TITLE", "Королевский"], ["PER", "Рубак"], ["PER", "Змеиных Ремней"]], "bad": 0, "tp": 0, "fp": 3, "fn": 0}
+{"method": "mini_hints", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "26465.2", "entities": [["TITLE", "королева"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "mini_hints", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"], ["TITLE", "императором"]], "bad": 0, "tp": 1, "fp": 1, "fn": 0}
+{"method": "mini_hints", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "20949.3", "entities": [["MAGIC", "магия Куральд Эмурланна"]], "bad": 0, "tp": 0, "fp": 1, "fn": 2}
+{"method": "mini_hints", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "mini_hints", "id": "21573.0", "entities": [["TITLE", "король"]], "bad": 0, "tp": 0, "fp": 1, "fn": 0}
+{"method": "vote", "id": "19901.5", "entities": [["LOC", "Летер"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "25673.0", "entities": [["PER", "Мидик"], ["RACE", "летерийца"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "22165.2", "entities": [["RACE", "Эдур"], ["MAGIC", "заклинаниями"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "17623.0", "entities": [["MAGIC", "Куральд Галейн"], ["PER", "Корло"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "20945.1", "entities": [["RACE", "тисте эдур"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "12385.3", "entities": [["RACE", "яггутам"], ["MAGIC", "Обители Льда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21173.3", "entities": [["LOC", "Высокого форта"], ["LOC", "крепости Бранс"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "22403.0", "entities": [["PER", "Удинаас"], ["LOC", "реки Моховой"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "vote", "id": "27193.0", "entities": [["TITLE", "Аквитор"], ["PER", "Трулла"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "18725.2", "entities": [["MAGIC", "Обители Смерти"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "17115.5", "entities": [["PER", "Бледного Бурука"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "16095.1", "entities": [["MAGIC", "заклинания"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "19367.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "25919.0", "entities": [["RACE", "тисте эдур"], ["LOC", "Вечный дом"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "18507.0", "entities": [["TITLE", "Седа"], ["LOC", "бухте Трейта"]], "bad": 0, "tp": 1, "fp": 1, "fn": 1}
+{"method": "vote", "id": "20101.0", "entities": [["PER", "Рулад"], ["PER", "Удинааса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "27055.3", "entities": [["PER", "Тегол Беддикт"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "17509.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "18713.0", "entities": [["TITLE", "Седа"], ["PER", "Брис"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21221.0", "entities": [["RACE", "эдур"], ["LOC", "Летераса"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "15099.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "23705.1", "entities": [["PER", "Странника"], ["LOC", "Летер"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "13599.0", "entities": [["PER", "Сэрен"], ["PER", "Пернатую Ведьму"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "16803.3", "entities": [["RACE", "т’лан имассы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "19839.5", "entities": [["TITLE", "Седа"], ["PER", "Куру Кван"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "19699.2", "entities": [["RACE", "Летерийцы"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "17091.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "23871.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21723.4", "entities": [["MAGIC", "магии"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "16923.0", "entities": [["LOC", "Предел Фентов"], ["TITLE", "атри-преда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "14767.4", "entities": [["TITLE", "аквиторов"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "26465.2", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "16899.0", "entities": [["TITLE", "Финадд"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "20585.0", "entities": [["PER", "Маэль"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "17243.1", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}
+{"method": "vote", "id": "25381.0", "entities": [["MAGIC", "Колдовство"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "19847.0", "entities": [["PER", "Удинаас"], ["LOC", "Трейт"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "24215.0", "entities": [["PER", "Трулл Сэнгар"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "14763.2", "entities": [["MAGIC", "магией"], ["RACE", "эдур"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "16169.0", "entities": [["PER", "Ханнаном Мосагом"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "18509.1", "entities": [["MAGIC", "Седанс"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "20949.3", "entities": [["MAGIC", "магия"], ["MAGIC", "Куральд Эмурланна"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21149.1", "entities": [["TITLE", "финадд"], ["RACE", "дшеков"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21539.0", "entities": [["TITLE", "преда"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "19289.1", "entities": [["PER", "Морох Неват"], ["TITLE", "финадда"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "13595.0", "entities": [["MAGIC", "Обитель Дракона"]], "bad": 0, "tp": 1, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21273.1", "entities": [["LOC", "Летера"], ["MAGIC", "Обители"]], "bad": 0, "tp": 2, "fp": 0, "fn": 0}
+{"method": "vote", "id": "21573.0", "entities": [], "bad": 0, "tp": 0, "fp": 0, "fn": 0}

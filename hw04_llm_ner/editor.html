@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Полночный прилив · Проверка разметки</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:880px;background:#f6f5f0;color:#192f34;font:16px/1.5 system-ui;padding:4vh 4vw}
+h1{font:36px Georgia;margin:4px 0 16px}header,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+small{color:#546269;letter-spacing:1px}button{border:1px solid #cad4d2;padding:10px 15px;border-radius:8px;background:#fff;color:inherit;cursor:pointer;font:inherit}
+button:hover{border-color:#136556}button:disabled{opacity:.42;cursor:default}
+.primary{background:#15584e;color:white}progress{width:100%;accent-color:#15584e;height:9px}
+article{margin:22px 0 14px;padding:24px;background:white;border-radius:14px;border:1px solid #dfe4df}
+#text{font:26px/1.7 Georgia;margin:22px 0;min-height:110px}
+mark,button[data-label]{background:var(--bg);color:#152f33;border-radius:4px}
+mark{padding:3px 0}#list,#labels{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#list button{font-size:14px;padding:6px 10px}#msg{min-height:1.6em;color:#994100}
+details{margin-top:22px}summary{cursor:pointer}#number{font-variant-numeric:tabular-nums}
+</style>
+<header><small>ДЗ 04　 /　 ПРОВЕРКА ТЕСТА</small><span id="count"></span></header>
+<h1>Полночный прилив</h1>
+<progress id="progress"></progress>
+<article>
+<div class="bar"><small id="number"></small><span id="status"></span></div>
+<div id="text"></div>
+<div id="list"></div>
+Выделите фразу в тексте и выберите класс. Нажмите на метку с ×, чтобы удалить её.
+<div id="labels"></div>
+<div id="msg" role="status"></div>
+<div class="bar"><button id="prev">← Назад</button><button id="check" class="primary">Проверено →</button><button id="next">Пропустить →</button></div>
+</article>
+<div class="bar"><button id="reset">Вернуть исходные метки строки</button><button id="save">Скачать проверку</button></div>
+<details open><summary>Как размечать</summary>
+<p>Берите самую длинную точную форму без вложений. Звание и имя разделяйте. Пустая строка допустима.</p>
+<p><b>PER</b> — имена, прозвища и боги. <b>LOC</b> — физические места, в том числе здания. Родовые слова вроде «река» не включайте, если они не часть названия. <b>RACE</b> — народы и их представители, без прилагательных.</p>
+<p><b>MAGIC</b> — магия, чары, колдовство, чародейство, заклинания, магические миры, Обители и Седанс. <b>TITLE</b> — только аквитор, атри-преда, преда, седа, финадд, посланник и королевский вольник в любой падежной форме.</p>
+</details>
+<script>
+const source=/*DATA*/[];
+const $=id=>document.getElementById(id);
+const colors={PER:'#c5e8e4',LOC:'#cfe1ff',RACE:'#ffdea9',MAGIC:'#e7d8ff',TITLE:'#f8ccce'};
+const key='ner-'+JSON.stringify(source).length+'-'+source.map(r=>r.id).join('-');
+let rows=structuredClone(source), index=0, selected='';
+try{const draft=localStorage.getItem(key);if(draft)rows=JSON.parse(draft)}catch{}
+const first=rows.findIndex(r=>!r.checked);
+if(first>=0)index=first;
+function paint(node,label){node.style.setProperty('--bg',colors[label]);node.dataset.label=label}
+function render(){
+  const row=rows[index],n=rows.filter(r=>r.checked).length;
+  $('count').textContent='Проверено '+n+' из '+rows.length;
+  $('progress').max=rows.length;$('progress').value=n;
+  $('number').textContent='№ '+(index+1)+'　 /　 '+row.id;
+  $('status').textContent=row.checked?'✓ Проверено':'Ожидает проверки';
+  $('save').disabled=n!==rows.length;$('prev').disabled=index===0;
+  $('next').disabled=index===rows.length-1;
+  $('msg').textContent=n===rows.length?'Готово. Скачайте файл проверки.':'';
+  $('text').replaceChildren();$('list').replaceChildren();selected='';
+  let start=0;
+  const pos=e=>row.text.indexOf(e[1]);
+  row.entities.sort((a,b)=>pos(a)-pos(b));
+  row.entities.forEach(([label,value],i)=>{
+    const at=row.text.indexOf(value), mark=document.createElement('mark');
+    paint(mark,label);mark.textContent=value;mark.title=label;
+    $('text').append(row.text.slice(start,at),mark);start=at+value.length;
+    const chip=document.createElement('button');paint(chip,label);
+    chip.textContent=label+' · '+value+' ×';
+    chip.onclick=()=>{row.entities.splice(i,1);row.checked=false;render()};
+    $('list').append(chip);
+  });
+  $('text').append(row.text.slice(start));
+  try{localStorage.setItem(key,JSON.stringify(rows))}catch{$('msg').textContent='Автосохранение недоступно. Не закрывайте страницу до выгрузки.'}
+}
+document.addEventListener('selectionchange',()=>{
+  const s=getSelection();
+  if(s&&!s.isCollapsed&&$('text').contains(s.anchorNode)&&$('text').contains(s.focusNode))selected=s.toString().trim();
+});
+for(const label in colors){
+  const btn=document.createElement('button');btn.textContent=label;paint(btn,label);
+  btn.onclick=()=>{
+    const r=rows[index],v=selected,a=r.text.indexOf(v),b=a+v.length;
+    const word=c=>/[\p{L}\d’'-]/u.test(c||'');
+    if(!v||a<0||a!==r.text.lastIndexOf(v)||word(r.text[a-1])||word(r.text[b])){
+      $('msg').textContent='Выделите уникальное упоминание целиком.';return;
+    }
+    if(r.entities.some(([,s])=>r.text.indexOf(s)<b&&r.text.indexOf(s)+s.length>a)){
+      $('msg').textContent='Сначала удалите пересекающуюся метку.';return;
+    }
+    r.entities.push([label,v]);r.checked=false;render();
+  };$('labels').append(btn);
+}
+$('check').onclick=()=>{
+  rows[index].checked=true;
+  const next=rows.findIndex((r,i)=>i>index&&!r.checked);
+  const any=rows.findIndex(r=>!r.checked);
+  if(any>=0)index=next>=0?next:any;
+  render();
+};
+$('prev').onclick=()=>{index--;render()};
+$('next').onclick=()=>{index++;render()};
+$('reset').onclick=()=>{rows[index]=structuredClone(source[index]);render()};
+$('save').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(rows)],{type:'application/json'}));
+  a.download='reviewed.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+if(rows.length)render();else $('msg').textContent='Откройте review.html после запуска review.py';
+</script>
+</html>

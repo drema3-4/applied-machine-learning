@@ -1,0 +1,7 @@
+local/
+review.html
+reviewed*.json
+.ruff_cache/
+.uv-cache/
+reviewed.tmp
+reviewed.jsonl

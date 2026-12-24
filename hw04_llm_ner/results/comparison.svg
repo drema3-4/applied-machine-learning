@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="923" viewBox="0 0 1040 923" role="img">
+<title>Точный F1, токены и время HTTP на 48 предложениях</title>
+<rect width="100%" height="100%" fill="#f7f8fa"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#192d3e">
+<text x="26" y="39" font-size="25" font-weight="700">Разметка 48 предложений</text>
+<text x="26" y="77" font-size="15" font-weight="600">Метод</text>
+<text x="250" y="77" font-size="15" font-weight="600">Точный F1</text>
+<text x="518" y="77" font-size="15" font-weight="600">Токены</text>
+<text x="786" y="77" font-size="15" font-weight="600">Время API, с</text>
+<rect x="14" y="85" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="107" font-size="16" font-weight="400">Claude Sonnet 5.6</text>
+<rect x="250" y="95" width="149.11" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="107" font-size="15" font-weight="400">0,968</text>
+<rect x="518" y="95" width="34.53" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="107" font-size="15" font-weight="400">6204</text>
+<rect x="786" y="95" width="23.82" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="107" font-size="15" font-weight="400">41,0</text>
+<text x="26" y="144" font-size="16" font-weight="400">Qwen4 Max</text>
+<rect x="250" y="132" width="149.11" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="144" font-size="15" font-weight="400">0,968</text>
+<rect x="518" y="132" width="42.61" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="144" font-size="15" font-weight="400">7654</text>
+<rect x="786" y="132" width="47.20" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="144" font-size="15" font-weight="400">81,2</text>
+<rect x="14" y="159" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="181" font-size="16" font-weight="400">Gemini 3.1 Pro Preview</text>
+<rect x="250" y="169" width="149.11" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="181" font-size="15" font-weight="400">0,968</text>
+<rect x="518" y="169" width="33.97" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="181" font-size="15" font-weight="400">6103</text>
+<rect x="786" y="169" width="48.77" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="181" font-size="15" font-weight="400">83,9</text>
+<text x="26" y="218" font-size="16" font-weight="400">Голосование 3 из 5</text>
+<rect x="250" y="206" width="149.11" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="218" font-size="15" font-weight="400">0,968</text>
+<rect x="518" y="206" width="154.00" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="218" font-size="15" font-weight="400">27666</text>
+<rect x="786" y="206" width="154.00" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="218" font-size="15" font-weight="400">264,9</text>
+<rect x="14" y="233" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="255" font-size="16" font-weight="400">Словарь</text>
+<rect x="250" y="243" width="147.74" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="255" font-size="15" font-weight="400">0,959</text>
+<rect x="518" y="243" width="0.00" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="255" font-size="15" font-weight="400">0</text>
+<rect x="786" y="243" width="0.00" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="255" font-size="15" font-weight="400">0,0</text>
+<text x="26" y="292" font-size="16" font-weight="400">GPT-6.3 Astra</text>
+<rect x="250" y="280" width="142.91" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="292" font-size="15" font-weight="400">0,928</text>
+<rect x="518" y="280" width="20.62" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="292" font-size="15" font-weight="400">3705</text>
+<rect x="786" y="280" width="19.77" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="292" font-size="15" font-weight="400">34,0</text>
+<rect x="14" y="307" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="329" font-size="16" font-weight="400">Словарь + Qwen</text>
+<rect x="250" y="317" width="142.15" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="329" font-size="15" font-weight="400">0,923</text>
+<rect x="518" y="317" width="2.49" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="329" font-size="15" font-weight="400">448</text>
+<rect x="786" y="317" width="3.10" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="329" font-size="15" font-weight="400">5,3</text>
+<text x="26" y="366" font-size="16" font-weight="400">Mini + словарь</text>
+<rect x="250" y="354" width="132.33" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="366" font-size="15" font-weight="400">0,859</text>
+<rect x="518" y="354" width="27.46" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="366" font-size="15" font-weight="400">4934</text>
+<rect x="786" y="354" width="23.05" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="366" font-size="15" font-weight="400">39,6</text>
+<rect x="14" y="381" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="403" font-size="16" font-weight="400">GPT-4.1</text>
+<rect x="250" y="391" width="128.72" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="403" font-size="15" font-weight="400">0,836</text>
+<rect x="518" y="391" width="22.27" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="403" font-size="15" font-weight="400">4000</text>
+<rect x="786" y="391" width="14.44" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="403" font-size="15" font-weight="400">24,8</text>
+<text x="26" y="440" font-size="16" font-weight="400">GPT-4.1 Mini</text>
+<rect x="250" y="428" width="110.50" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="440" font-size="15" font-weight="400">0,718</text>
+<rect x="518" y="428" width="22.05" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="440" font-size="15" font-weight="400">3962</text>
+<rect x="786" y="428" width="12.59" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="440" font-size="15" font-weight="400">21,7</text>
+<rect x="14" y="455" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="477" font-size="16" font-weight="400">Словарь NLP №3</text>
+<rect x="250" y="465" width="100.63" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="477" font-size="15" font-weight="400">0,653</text>
+<rect x="518" y="465" width="0.00" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="477" font-size="15" font-weight="400">0</text>
+<rect x="786" y="465" width="0.00" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="477" font-size="15" font-weight="400">0,0</text>
+<text x="26" y="514" font-size="16" font-weight="400">Qwen3 30B</text>
+<rect x="250" y="502" width="89.34" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="514" font-size="15" font-weight="400">0,580</text>
+<rect x="518" y="502" width="23.80" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="514" font-size="15" font-weight="400">4275</text>
+<rect x="786" y="502" width="25.79" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="514" font-size="15" font-weight="400">44,4</text>
+<rect x="14" y="529" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="551" font-size="16" font-weight="400">Nano · GEPA</text>
+<rect x="250" y="539" width="84.00" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="551" font-size="15" font-weight="400">0,545</text>
+<rect x="518" y="539" width="54.99" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="551" font-size="15" font-weight="400">9879</text>
+<rect x="786" y="539" width="14.82" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="551" font-size="15" font-weight="400">25,5</text>
+<text x="26" y="588" font-size="16" font-weight="400">Nano · по одному</text>
+<rect x="250" y="576" width="81.67" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="588" font-size="15" font-weight="400">0,530</text>
+<rect x="518" y="576" width="53.80" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="588" font-size="15" font-weight="400">9665</text>
+<rect x="786" y="576" width="69.59" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="588" font-size="15" font-weight="400">119,7</text>
+<rect x="14" y="603" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="625" font-size="16" font-weight="400">Nano · RU</text>
+<rect x="250" y="613" width="77.00" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="625" font-size="15" font-weight="400">0,500</text>
+<rect x="518" y="613" width="25.52" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="625" font-size="15" font-weight="400">4584</text>
+<rect x="786" y="613" width="13.74" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="625" font-size="15" font-weight="400">23,6</text>
+<text x="26" y="662" font-size="16" font-weight="400">Nano · строки</text>
+<rect x="250" y="650" width="66.66" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="662" font-size="15" font-weight="400">0,433</text>
+<rect x="518" y="650" width="20.23" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="662" font-size="15" font-weight="400">3635</text>
+<rect x="786" y="650" width="15.17" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="662" font-size="15" font-weight="400">26,1</text>
+<rect x="14" y="677" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="699" font-size="16" font-weight="400">Nano · разбор троек</text>
+<rect x="250" y="687" width="64.17" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="699" font-size="15" font-weight="400">0,417</text>
+<rect x="518" y="687" width="31.77" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="699" font-size="15" font-weight="400">5708</text>
+<rect x="786" y="687" width="14.99" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="699" font-size="15" font-weight="400">25,8</text>
+<text x="26" y="736" font-size="16" font-weight="400">Nano · три примера</text>
+<rect x="250" y="724" width="59.11" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="736" font-size="15" font-weight="400">0,384</text>
+<rect x="518" y="724" width="31.77" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="736" font-size="15" font-weight="400">5708</text>
+<rect x="786" y="724" width="14.99" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="736" font-size="15" font-weight="400">25,8</text>
+<rect x="14" y="751" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="773" font-size="16" font-weight="400">Nano · EN</text>
+<rect x="250" y="761" width="58.80" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="773" font-size="15" font-weight="400">0,382</text>
+<rect x="518" y="761" width="20.66" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="773" font-size="15" font-weight="400">3712</text>
+<rect x="786" y="761" width="11.25" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="773" font-size="15" font-weight="400">19,4</text>
+<text x="26" y="810" font-size="16" font-weight="400">Nano · Caveman</text>
+<rect x="250" y="798" width="44.80" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="810" font-size="15" font-weight="400">0,291</text>
+<rect x="518" y="798" width="19.13" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="810" font-size="15" font-weight="400">3436</text>
+<rect x="786" y="798" width="12.55" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="810" font-size="15" font-weight="400">21,6</text>
+<rect x="14" y="825" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="847" font-size="16" font-weight="400">Nano · Ponytail</text>
+<rect x="250" y="835" width="38.50" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="847" font-size="15" font-weight="400">0,250</text>
+<rect x="518" y="835" width="22.06" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="847" font-size="15" font-weight="400">3963</text>
+<rect x="786" y="835" width="13.83" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="847" font-size="15" font-weight="400">23,8</text>
+<text x="26" y="903" font-size="14" font-weight="400">F1 — чем выше, тем лучше. Токены и время — чем меньше, тем лучше. У каждой колонки своя шкала.</text>
+</g></svg>
