@@ -1,0 +1,2 @@
+{"name": "early/8", "hash": "a8ceb55af4c0b45e37f7ad43d153e36a614401acdaca23a8535e205d52bae490", "requested": "openai/gpt-4.1-nano", "start": "2026-12-24T20:41:34.826+04:00", "seconds": 0.4141, "status": 403, "rub": 0.0, "cap": 512}
+{"name": "early/8", "hash": "a8ceb55af4c0b45e37f7ad43d153e36a614401acdaca23a8535e205d52bae490", "requested": "openai/gpt-4.1-nano", "start": "2026-12-24T20:42:00.157+04:00", "seconds": 0.1518, "status": 403, "rub": 0.0, "cap": 512}

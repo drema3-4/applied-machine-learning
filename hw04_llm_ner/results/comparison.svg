@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="664" viewBox="0 0 1040 664" role="img">
+<title>Точный F1, токены и время HTTP на 48 предложениях</title>
+<rect width="100%" height="100%" fill="#f7f8fa"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#192d3e">
+<text x="26" y="39" font-size="25" font-weight="700">Разметка 48 предложений</text>
+<text x="26" y="77" font-size="15" font-weight="600">Метод</text>
+<text x="250" y="77" font-size="15" font-weight="600">Точный F1</text>
+<text x="518" y="77" font-size="15" font-weight="600">Токены</text>
+<text x="786" y="77" font-size="15" font-weight="600">Время API, с</text>
+<rect x="14" y="85" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="107" font-size="16" font-weight="400">Словарь</text>
+<rect x="250" y="95" width="147.74" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="107" font-size="15" font-weight="400">0,959</text>
+<rect x="518" y="95" width="0.00" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="107" font-size="15" font-weight="400">0</text>
+<rect x="786" y="95" width="0.00" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="107" font-size="15" font-weight="400">0,0</text>
+<text x="26" y="144" font-size="16" font-weight="400">Словарь + Qwen</text>
+<rect x="250" y="132" width="142.15" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="144" font-size="15" font-weight="400">0,923</text>
+<rect x="518" y="132" width="6.98" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="144" font-size="15" font-weight="400">448</text>
+<rect x="786" y="132" width="6.86" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="144" font-size="15" font-weight="400">5,3</text>
+<rect x="14" y="159" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="181" font-size="16" font-weight="400">GPT-4.1 Mini</text>
+<rect x="250" y="169" width="110.50" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="181" font-size="15" font-weight="400">0,718</text>
+<rect x="518" y="169" width="61.76" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="181" font-size="15" font-weight="400">3962</text>
+<rect x="786" y="169" width="27.86" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="181" font-size="15" font-weight="400">21,7</text>
+<text x="26" y="218" font-size="16" font-weight="400">Словарь NLP №3</text>
+<rect x="250" y="206" width="100.63" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="218" font-size="15" font-weight="400">0,653</text>
+<rect x="518" y="206" width="0.00" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="218" font-size="15" font-weight="400">0</text>
+<rect x="786" y="206" width="0.00" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="218" font-size="15" font-weight="400">0,0</text>
+<rect x="14" y="233" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="255" font-size="16" font-weight="400">Qwen3 30B</text>
+<rect x="250" y="243" width="89.34" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="255" font-size="15" font-weight="400">0,580</text>
+<rect x="518" y="243" width="66.64" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="255" font-size="15" font-weight="400">4275</text>
+<rect x="786" y="243" width="57.07" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="255" font-size="15" font-weight="400">44,4</text>
+<text x="26" y="292" font-size="16" font-weight="400">Nano · GEPA</text>
+<rect x="250" y="280" width="84.00" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="292" font-size="15" font-weight="400">0,545</text>
+<rect x="518" y="280" width="154.00" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="292" font-size="15" font-weight="400">9879</text>
+<rect x="786" y="280" width="32.79" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="292" font-size="15" font-weight="400">25,5</text>
+<rect x="14" y="307" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="329" font-size="16" font-weight="400">Nano · по одному</text>
+<rect x="250" y="317" width="81.67" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="329" font-size="15" font-weight="400">0,530</text>
+<rect x="518" y="317" width="150.66" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="329" font-size="15" font-weight="400">9665</text>
+<rect x="786" y="317" width="154.00" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="329" font-size="15" font-weight="400">119,7</text>
+<text x="26" y="366" font-size="16" font-weight="400">Nano · RU</text>
+<rect x="250" y="354" width="77.00" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="366" font-size="15" font-weight="400">0,500</text>
+<rect x="518" y="354" width="71.46" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="366" font-size="15" font-weight="400">4584</text>
+<rect x="786" y="354" width="30.41" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="366" font-size="15" font-weight="400">23,6</text>
+<rect x="14" y="381" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="403" font-size="16" font-weight="400">Nano · строки</text>
+<rect x="250" y="391" width="66.66" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="403" font-size="15" font-weight="400">0,433</text>
+<rect x="518" y="391" width="56.66" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="403" font-size="15" font-weight="400">3635</text>
+<rect x="786" y="391" width="33.57" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="403" font-size="15" font-weight="400">26,1</text>
+<text x="26" y="440" font-size="16" font-weight="400">Nano · разбор троек</text>
+<rect x="250" y="428" width="64.17" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="440" font-size="15" font-weight="400">0,417</text>
+<rect x="518" y="428" width="88.98" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="440" font-size="15" font-weight="400">5708</text>
+<rect x="786" y="428" width="33.16" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="440" font-size="15" font-weight="400">25,8</text>
+<rect x="14" y="455" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="477" font-size="16" font-weight="400">Nano · три примера</text>
+<rect x="250" y="465" width="59.11" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="477" font-size="15" font-weight="400">0,384</text>
+<rect x="518" y="465" width="88.98" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="477" font-size="15" font-weight="400">5708</text>
+<rect x="786" y="465" width="33.16" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="477" font-size="15" font-weight="400">25,8</text>
+<text x="26" y="514" font-size="16" font-weight="400">Nano · EN</text>
+<rect x="250" y="502" width="58.80" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="514" font-size="15" font-weight="400">0,382</text>
+<rect x="518" y="502" width="57.86" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="514" font-size="15" font-weight="400">3712</text>
+<rect x="786" y="502" width="24.89" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="514" font-size="15" font-weight="400">19,4</text>
+<rect x="14" y="529" width="1012" height="34" rx="4" fill="#eaf0f4"/>
+<text x="26" y="551" font-size="16" font-weight="400">Nano · Caveman</text>
+<rect x="250" y="539" width="44.80" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="551" font-size="15" font-weight="400">0,291</text>
+<rect x="518" y="539" width="53.56" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="551" font-size="15" font-weight="400">3436</text>
+<rect x="786" y="539" width="27.76" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="551" font-size="15" font-weight="400">21,6</text>
+<text x="26" y="588" font-size="16" font-weight="400">Nano · Ponytail</text>
+<rect x="250" y="576" width="38.50" height="12" rx="3" fill="#16756d"/>
+<text x="414" y="588" font-size="15" font-weight="400">0,250</text>
+<rect x="518" y="576" width="61.78" height="12" rx="3" fill="#4e629e"/>
+<text x="682" y="588" font-size="15" font-weight="400">3963</text>
+<rect x="786" y="576" width="30.60" height="12" rx="3" fill="#a25a31"/>
+<text x="950" y="588" font-size="15" font-weight="400">23,8</text>
+<text x="26" y="644" font-size="14" font-weight="400">F1 — чем выше, тем лучше. Токены и время — чем меньше, тем лучше. У каждой колонки своя шкала.</text>
+</g></svg>
