@@ -1,0 +1,10 @@
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+pandas==2.3.3
+matplotlib==3.10.6
+threadpoolctl>=3.5,<4
+ipykernel>=6.29,<8
+# Only used when rebuilding the embeddings
+onnxruntime==1.22.1
+tokenizers==0.22.1
