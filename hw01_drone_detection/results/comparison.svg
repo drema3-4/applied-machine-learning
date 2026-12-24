@@ -258,7 +258,7 @@ z
    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #162e44" x="47.52" y="39.69" transform="rotate(-0 47.52 39.69)">Качество на тестовой выборке</text>
   </g>
   <g id="text_23">
-   <text style="font-size: 11.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #51677a" x="47.52" y="66.906" transform="rotate(-0 47.52 66.906)">mAP50–95, %    /    1 661 кадр    /    восемь независимых запусков</text>
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #51677a" x="47.52" y="66.906" transform="rotate(-0 47.52 66.906)">mAP50-95, %    /    1 661 кадр    /    восемь независимых запусков</text>
   </g>
  </g>
  <defs>

@@ -39,6 +39,7 @@ def pack(root: Path, source: Path, output: Path) -> None:
         "scripts/*.py",
         "tests/**/*.py",
         "docs/**/*.md",
+        "docs/assets/*.svg",
         "results/*.csv",
         "results/*.svg",
         "results/examples.json",
