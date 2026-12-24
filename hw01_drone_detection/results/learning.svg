@@ -516,7 +516,7 @@ L 824.562857 250.971602
    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #162e44" x="47.52" y="39.69" transform="rotate(-0 47.52 39.69)">Динамика качества на валидации</text>
   </g>
   <g id="text_26">
-   <text style="font-size: 11.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #51677a" x="47.52" y="66.906" transform="rotate(-0 47.52 66.906)">mAP50–95, %    /    шаги SGD    /    затенён период с псевдометками в запусках 04 и 08</text>
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #51677a" x="47.52" y="66.906" transform="rotate(-0 47.52 66.906)">mAP50-95, %    /    шаги SGD    /    заливка показывает этап с псевдометками в 04 и 08</text>
   </g>
   <g id="legend_1">
    <g id="line2d_43">

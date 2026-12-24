@@ -50,14 +50,14 @@ def bars(by_size: bool) -> Figure:
             ("Faster R-CNN · 05", BLUE, "05"),
             ("Faster R-CNN · 06", ORANGE, "06"),
         ]
-        labels = [f"{r['size']} px\nn = {r['frames']}" for r in rows]
+        labels = [f"{r['size'].replace('–', '-')} px\nn = {r['frames']}" for r in rows]
         values = [
             [100 * int(r[f"tp_{run}"]) / int(r["frames"]) for r in rows] for _, _, run in groups
         ]
     else:
         rows = table("summary.csv")
         title = "Качество на тестовой выборке"
-        subtitle = "mAP50–95, %    /    1 661 кадр    /    восемь независимых запусков"
+        subtitle = "mAP50-95, %    /    1 661 кадр    /    восемь независимых запусков"
         groups = [("YOLO11n", TEAL, ""), ("Faster R-CNN", BLUE, "")]
         labels = list(NAMES)
         values = [[100 * float(r["map50_95"]) for r in rows[i : i + 4]] for i in (0, 4)]
@@ -89,7 +89,7 @@ def learning() -> Figure:
     rows = table("validation.csv")
     fig = canvas(
         "Динамика качества на валидации",
-        "mAP50–95, %    /    шаги SGD    /    затенён период с псевдометками в запусках 04 и 08",
+        "mAP50-95, %    /    шаги SGD    /    заливка показывает этап с псевдометками в 04 и 08",
     )
     for j, title in enumerate(("YOLO11n", "Faster R-CNN")):
         ax = fig.add_axes((0.065 + j * 0.49, 0.18, 0.415, 0.5))
