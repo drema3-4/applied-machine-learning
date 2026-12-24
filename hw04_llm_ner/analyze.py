@@ -5,6 +5,7 @@ import csv
 import json
 import random
 from collections import Counter
+from collections.abc import Iterator
 from dataclasses import asdict, dataclass
 from math import ceil
 from pathlib import Path
@@ -58,6 +59,10 @@ TAGS = [
 VOTERS = tuple(tag for tag in EXTRA if tag != "mini_hints")
 
 
+class IncompleteRun(ValueError):
+    """Raised when an experiment has not received every response yet."""
+
+
 @dataclass
 class Prediction:
     entities: list[Pair]
@@ -102,7 +107,8 @@ def predictions(
         if tag == "cascade"
         else groups(rows, "test", size)
     )
-    by_name = {c["name"]: c["output"] for c in calls if "output" in c}
+    # Failed attempts affect latency, but only final responses are scored.
+    by_name = {c["name"]: c for c in calls if "output" in c}
     if len(by_name) != sum("output" in c for c in calls):
         raise ValueError(f"Duplicated predictions for {tag}")
     configs = variants(rows) | new_models()
@@ -112,17 +118,19 @@ def predictions(
     if tag == "gepa":
         configs[tag] = (NANO, best_prompt(directory), BATCH)
     model, prompt, _ = configs[tag]
-    hashes = {c["name"]: c["hash"] for c in calls if "output" in c}
     found = {}
     for i, batch in enumerate(batches):
         name = f"{tag}/{i}"
         _, expected = request_data(
             name, model, prompt, model_input(tag, batch), token_cap(model)
         )
-        if hashes[name] != expected:
+        if name not in by_name:
+            raise IncompleteRun(f"No saved response for {name}")
+        call = by_name[name]
+        if call["hash"] != expected:
             raise ValueError(f"Stale response: {name}")
         values, bad = decode(
-            by_name[name], len(batch), tag == "compact", repair
+            call["output"], len(batch), tag == "compact", repair
         )
         for j, (row, entities) in enumerate(zip(batch, values, strict=True)):
             # Count unassigned records once per block.
@@ -230,23 +238,12 @@ def save_csv(path: Path, items: list[dict]) -> None:
         writer.writerows(items)
 
 
-def evaluate(
-    rows: list[Sample],
-    out: Path,
-    partial: bool = False,
-    directory: Path = RESULTS,
-) -> None:
-    calls = read_log(directory / "calls.jsonl")
-    if not calls:
-        raise ValueError(f"No API log found in {directory}")
+def series(
+    rows: list[Sample], calls: list[dict], directory: Path, partial: bool
+) -> Iterator[tuple[str, list[dict], dict[str, Prediction]]]:
+    """Reuse the same calls for alternative decoders and voting."""
     test = [r for r in rows if r.split == "test"]
-    summaries = []
-    classes = []
-    details = []
-    errors = []
-    dictionary = predictions("dictionary", rows, [])
-    ballots = []
-    blocks = {}
+    ballots: list[dict[str, Prediction]] = []
     for tag in TAGS:
         subset = [
             c
@@ -266,46 +263,18 @@ def evaluate(
         else:
             try:
                 pred = predictions(tag, rows, subset, directory)
-            except KeyError:
+            except IncompleteRun:
                 if partial:
                     continue
                 raise
             if tag in VOTERS:
                 ballots.append(pred)
-        counts = []
-        for row in test:
-            p = pred[row.id]
-            c = score(row, p.entities) + Counts(fp=p.malformed)
-            counts.append(c)
-            details.append(
-                dict(
-                    method=tag,
-                    id=row.id,
-                    entities=p.entities,
-                    bad=p.malformed,
-                    **asdict(c),
-                )
-            )
-        blocks[tag] = [
-            sum(counts[i : i + BATCH], Counts())
-            for i in range(0, len(counts), BATCH)
-        ]
-        for label in LABELS:
-            by_class = sum(
-                (score(row, pred[row.id].entities, label) for row in test),
-                Counts(),
-            )
-            classes.append(dict(method=tag, label=label, **metrics(by_class)))
-        stats = usage(subset)
-        errors.append(dict(method=tag, **diagnose(test, pred, dictionary)))
-        summaries.append(
-            dict(
-                method=tag,
-                malformed=sum(p.malformed for p in pred.values()),
-                **metrics(sum(counts, Counts())),
-                **stats,
-            )
-        )
+        yield tag, subset, pred
+
+
+def add_intervals(
+    summaries: list[dict], blocks: dict[str, list[Counts]]
+) -> None:
     for summary in summaries:
         tag = summary["method"]
         for baseline, prefix in (
@@ -325,6 +294,85 @@ def evaluate(
             summary["seconds"],
             summary["rub"],
         )
+
+
+def stage_costs(calls: list[dict]) -> list[dict]:
+    # Group raw requests once, even when several methods reuse a response.
+    stages: dict[str, list[dict]] = {
+        "gepa_search": [],
+        "evaluation": [],
+        "strong": [],
+    }
+    for call in calls:
+        tag = call["name"].split("/")[0]
+        if tag == "tune":
+            stages["gepa_search"].append(call)
+        elif tag in EXTRA:
+            stages["strong"].append(call)
+        else:
+            stages["evaluation"].append(call)
+    stages["total"] = calls
+    return [dict(stage=s, **usage(group)) for s, group in stages.items()]
+
+
+def class_scores(
+    tag: str, test: list[Sample], pred: dict[str, Prediction]
+) -> Iterator[dict]:
+    for label in LABELS:
+        by_class = sum(
+            (score(row, pred[row.id].entities, label) for row in test),
+            Counts(),
+        )
+        yield dict(method=tag, label=label, **metrics(by_class))
+
+
+def evaluate(
+    rows: list[Sample],
+    out: Path,
+    partial: bool = False,
+    directory: Path = RESULTS,
+) -> None:
+    calls = read_log(directory / "calls.jsonl")
+    if not calls:
+        raise ValueError(f"No API log found in {directory}")
+    test = [r for r in rows if r.split == "test"]
+    summaries = []
+    classes = []
+    details = []
+    errors = []
+    dictionary = predictions("dictionary", rows, [])
+    blocks: dict[str, list[Counts]] = {}
+    for tag, subset, pred in series(rows, calls, directory, partial):
+        counts = []
+        for row in test:
+            p = pred[row.id]
+            c = score(row, p.entities) + Counts(fp=p.malformed)
+            counts.append(c)
+            details.append(
+                dict(
+                    method=tag,
+                    id=row.id,
+                    entities=p.entities,
+                    bad=p.malformed,
+                    **asdict(c),
+                )
+            )
+        blocks[tag] = [
+            sum(counts[i : i + BATCH], Counts())
+            for i in range(0, len(counts), BATCH)
+        ]
+        classes.extend(class_scores(tag, test, pred))
+        stats = usage(subset)
+        errors.append(dict(method=tag, **diagnose(test, pred, dictionary)))
+        summaries.append(
+            dict(
+                method=tag,
+                malformed=sum(p.malformed for p in pred.values()),
+                **metrics(sum(counts, Counts())),
+                **stats,
+            )
+        )
+    add_intervals(summaries, blocks)
     out.mkdir(exist_ok=True, parents=True)
     save_csv(out / "metrics.csv", summaries)
     save_csv(out / "classes.csv", classes)
@@ -333,27 +381,7 @@ def evaluate(
         "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in details),
         encoding="utf8",
     )
-    extension = [c for c in calls if c["name"].split("/")[0] in EXTRA]
-    costs = [
-        dict(stage=s, **usage(subset))
-        for s, subset in [
-            (
-                "gepa_search",
-                [c for c in calls if c["name"].startswith("tune/")],
-            ),
-            (
-                "evaluation",
-                [
-                    c
-                    for c in calls
-                    if not c["name"].startswith("tune/")
-                    and c["name"].split("/")[0] not in EXTRA
-                ],
-            ),
-            ("strong", extension),
-            ("total", calls),
-        ]
-    ]
+    costs = stage_costs(calls)
     save_csv(out / "costs.csv", costs)
     render(out)
     print(costs[-1])

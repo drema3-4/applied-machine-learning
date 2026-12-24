@@ -19,6 +19,7 @@ ADJ = r"(?:ый|ой|ая|ые|ое|ого|ому|ом|ым|ыми|ых|ую)"
 
 
 def forms(word: str) -> str:
+    """Approximate Russian case endings for names in the glossary."""
     word = re.escape(word)
     if word.endswith(("ый", "ая", "ые", "ое")):
         return word[:-2] + ADJ
@@ -32,6 +33,7 @@ def forms(word: str) -> str:
 
 
 def names(items: list[str]) -> str:
+    # Regex alternatives are tried in order. Prefer full names to aliases.
     return "|".join(
         " ".join(map(forms, item.split()))
         for item in sorted(items, key=len, reverse=True)
@@ -62,6 +64,7 @@ def rules() -> dict[str, re.Pattern[str]]:
             + r"|чародейств[оауем]+|заклинани(?:е|я|ю|ем|й|ями|ям|ях)"
             + r"|чар(?:ы|ам|ами|ах)?)"
         ),
+        # Exclude the ethnonym that also matches a generated place form.
         "LOC": r"(?!Летери\b)(?:" + names(places) + ")",
         "RACE": r"тисте (?:анди|эдур)|т’лан имасс"
         + NOUN
@@ -107,6 +110,7 @@ def annotate(text: str) -> list[Span]:
 
 
 def units(book: str) -> Iterator[tuple[str, str]]:
+    """Keep the original line numbers so benchmark IDs remain stable."""
     lines = book.splitlines()
     for i in range(lines.index("Пролог") + 1, lines.index("Глоссарий")):
         line = lines[i].strip()

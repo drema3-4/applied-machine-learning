@@ -33,6 +33,7 @@ def entities(model: ModuleType, patterns: dict, text: str) -> list[Pair]:
     tags = model.tag_tokens(tokens, patterns)
     pairs = []
     for token, tag in zip(tokens, tags, strict=True):
+        # In the original BIO encoding, odd tags start a new mention.
         if tag % 2:
             pairs.append((model.VOCAB_NER_TAGS[tag][2:], token))
         elif tag:

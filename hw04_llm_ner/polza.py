@@ -59,6 +59,7 @@ def request_data(
     if model in REASONING:
         options["reasoning_effort"] = "low"
     body = json.dumps(options, ensure_ascii=False).encode()
+    # Separate timed repetitions even when their request bodies match.
     digest = hashlib.sha256(name.encode() + body).hexdigest()
     return body, digest
 
@@ -89,7 +90,8 @@ class Client:
         body, digest = request_data(name, model, system, user, cap)
         if digest in self.cached:
             return self.cached[digest]["output"]
-        # Reserve at least one ruble before each request.
+        # Use the byte length as a conservative input token estimate.
+        # Allow 30% above catalogue prices and reserve at least one ruble.
         input_rate, output_rate = RATES[model]
         reserve = max(
             1.0, 1.3 * (len(body) * input_rate + cap * output_rate) / 1e6

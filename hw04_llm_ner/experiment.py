@@ -104,6 +104,7 @@ def run_test(
 
 
 def tune(client: Client, rows: list[Sample]) -> None:
+    """Optimize on train batches and select by mean F1 on dev batches."""
     data = {
         numbered(batch): batch
         for split in ("train", "dev")
@@ -111,6 +112,7 @@ def tune(client: Client, rows: list[Sample]) -> None:
     }
 
     def samples(split: str) -> list[DefaultDataInst]:
+        # Keep gold labels in the evaluator, outside the task prompt.
         return [
             DefaultDataInst(input=key, additional_context={}, answer="")
             for key, batch in data.items()
@@ -141,6 +143,7 @@ def tune(client: Client, rows: list[Sample]) -> None:
         )
 
     def reflect(prompt: str) -> str:
+        # The reflection model revises instructions from training errors.
         return client.complete(
             "tune/reflect",
             MINI,

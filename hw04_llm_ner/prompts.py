@@ -93,6 +93,7 @@ def recover(text: str) -> list:
     decoder = json.JSONDecoder()
     triples = []
     end = 0
+    # Decode each triple independently when the outer array is broken.
     for hit in re.finditer(r"\[\s*\d", text):
         if hit.start() < end:
             continue
@@ -131,12 +132,13 @@ def decode(
             items = recover(text) if repair else [None]
     result = [[] for _ in range(size)]
     errors = 0
+    valid_ids = {str(i) for i in range(1, size + 1)}
     for item in items if isinstance(items, list) else [None]:
         if (
             not isinstance(item, list)
             or len(item) != 3
             or not all(isinstance(s, str) for s in item[1:])
-            or str(item[0]) not in {str(i) for i in range(1, size + 1)}
+            or str(item[0]) not in valid_ids
         ):
             errors += 1
             continue

@@ -98,6 +98,7 @@ def score(
             errors += 1
             continue
         if span in gold:
+            # A second prediction of the same mention is a false positive.
             hits += 1
             gold.remove(span)
         else:

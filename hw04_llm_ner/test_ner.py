@@ -7,11 +7,13 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from analyze import (
+    IncompleteRun,
     Prediction,
     bootstrap,
     diagnose,
     majority,
     predictions,
+    stage_costs,
     usage,
 )
 from cascade import combine, selected
@@ -196,6 +198,17 @@ class BenchmarkTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     client.complete("changed", NANO, "A", "B")
                 conn.return_value.request.assert_not_called()
+
+    def test_incomplete_batch(self) -> None:
+        with self.assertRaisesRegex(IncompleteRun, "en/0"):
+            predictions("en", self.rows, [])
+
+    def test_stage_totals(self) -> None:
+        calls = read_log(RESULTS / "calls.jsonl")
+        *stages, total = stage_costs(calls)
+        for field in ("tokens", "requests", "seconds", "rub"):
+            self.assertAlmostEqual(sum(s[field] for s in stages), total[field])
+        self.assertEqual(total["requests"], len(calls))
 
     def test_strong_models(self) -> None:
         calls = read_log(RESULTS / "calls.jsonl")
