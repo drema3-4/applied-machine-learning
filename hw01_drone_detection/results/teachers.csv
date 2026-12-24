@@ -1,0 +1,3 @@
+run_id,cutoff,samples,distinct,frames,accepted,tp,fp,fn
+04,0.4,1300,631,1039,683,672,25,372
+08,0.5,1300,272,1039,272,238,165,806

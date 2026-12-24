@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590" font-family="Arial, sans-serif" text-anchor="middle" fill="#16344a">
+<title>Путь одного батча</title>
+<rect width="760" height="590" rx="14" fill="#f3f6fa"/>
+<text x="380" y="34" font-weight="bold" font-size="21">Путь одного батча</text>
+<rect x="34.0" y="52" width="692.0" height="70" rx="9" stroke="#006c63" fill="white"/><text x="380.0" y="80" font-size="19" font-weight="bold" fill="#006c63">main.py   /   run</text><text x="380.0" y="104" font-size="16">full.py запускает серию, experiment.py ведёт один эксперимент</text>
+<path d="M380 122v12H380.0v13" fill="none" stroke="#577186" stroke-width="2"/><path d="M374.0 145h12l-6 9z" fill="#577186"/>
+<rect x="34.0" y="156" width="692.0" height="70" rx="9" stroke="#006c63" fill="white"/><text x="380.0" y="184" font-size="19" font-weight="bold" fill="#006c63">batches.py   +   augment.py</text><text x="380.0" y="208" font-size="16">16 кадров с рамками, размер входа 640 × 640</text>
+<path d="M380.0 226v12H204.0v13" fill="none" stroke="#577186" stroke-width="2"/><path d="M198.0 249h12l-6 9z" fill="#577186"/>
+<rect x="34.0" y="260" width="340.0" height="70" rx="9" stroke="#006c63" fill="white"/><text x="204.0" y="288" font-size="19" font-weight="bold" fill="#006c63">YOLO11n</text><text x="204.0" y="312" font-size="16">models/yolo.py</text>
+<path d="M380.0 226v12H556.0v13" fill="none" stroke="#577186" stroke-width="2"/><path d="M550.0 249h12l-6 9z" fill="#577186"/>
+<rect x="386.0" y="260" width="340.0" height="70" rx="9" stroke="#345690" fill="white"/><text x="556.0" y="288" font-size="19" font-weight="bold" fill="#345690">Faster R-CNN</text><text x="556.0" y="312" font-size="16">models/faster.py</text>
+<path d="M204.0 330v12H380" fill="none" stroke="#577186" stroke-width="2"/>
+<path d="M556.0 330v12H380" fill="none" stroke="#577186" stroke-width="2"/>
+<path d="M380 330v12H380.0v13" fill="none" stroke="#577186" stroke-width="2"/><path d="M374.0 353h12l-6 9z" fill="#577186"/>
+<rect x="34.0" y="364" width="692.0" height="70" rx="9" stroke="#006c63" fill="white"/><text x="380.0" y="392" font-size="19" font-weight="bold" fill="#006c63">train.py   /   train_step</text><text x="380.0" y="416" font-size="16">Один из адаптеров вычисляет ошибку. SGD обновляет открытые группы.</text>
+<path d="M380 434v12H380.0v13" fill="none" stroke="#577186" stroke-width="2"/><path d="M374.0 457h12l-6 9z" fill="#577186"/>
+<rect x="34.0" y="468" width="692.0" height="70" rx="9" stroke="#006c63" fill="white"/><text x="380.0" y="496" font-size="19" font-weight="bold" fill="#006c63">results.py   /   валидация</text><text x="380.0" y="520" font-size="16">При улучшении mAP на val программа сохраняет best.pt</text>
+</svg>

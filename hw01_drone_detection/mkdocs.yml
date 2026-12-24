@@ -1,0 +1,35 @@
+site_name: "ДЗ №1 · DUT Anti-UAV Detection"
+site_description: "Как устроены эксперименты с YOLO11n и Faster R-CNN"
+theme:
+  name: mkdocs
+  locale: ru
+nav:
+  - Начало: index.md
+  - Архитектура: ARCHITECTURE.md
+  - Запуск: run.md
+  - Данные: data.md
+  - Справка Python: api.md
+strict: true
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
+    unrecognized_links: warn
+plugins:
+  - search:
+      lang: ru
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [.]
+          options:
+            allow_inspection: false
+            docstring_style: google
+            show_source: false
+            show_root_heading: true
+            show_signature_annotations: true
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true

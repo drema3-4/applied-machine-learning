@@ -1,0 +1,61 @@
+[project]
+name = "dut-hw1"
+version = "0.1.0"
+description = "ДЗ №1. Сравнение двух детекторов на DUT Anti-UAV Detection"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.9,<4",
+    "numpy>=2,<3",
+    "pillow>=11,<14",
+    "tqdm>=4.67,<5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<10",
+    "ruff>=0.11,<1",
+]
+docs = [
+    "mkdocs>=1.6,<2",
+    "mkdocstrings[python]>=0.29,<2",
+]
+train = ["torch==2.9.0", "torchvision==0.24.0", "ultralytics==8.3.235"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'", "sys_platform == 'linux' and platform_machine == 'x86_64'"]
+default-groups = ["dev", "docs"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["."]
+extend-exclude = ["data", "runs", "weights", "site"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "N", "ANN"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.pytest.ini_options]
+minversion = "8.3"
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers"
+markers = [
+    "gpu: проверки, требующие доступного устройства CUDA",
+    "weights: проверки с локальными весами моделей",
+    "slow: длительные интеграционные проверки",
+]
