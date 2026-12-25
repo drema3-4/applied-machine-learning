@@ -5,7 +5,7 @@
 | ДЗ | Решение | Материалы для проверки |
 |---|---|---|
 | 1 | [Обнаружение дронов](https://github.com/drema3-4/applied-machine-learning/blob/hw01-drone-detection/hw01_drone_detection/README.md) | [Отчёт](https://github.com/drema3-4/applied-machine-learning/blob/hw01-drone-detection/hw01_drone_detection/REPORT.md) · [Архитектура](https://github.com/drema3-4/applied-machine-learning/blob/hw01-drone-detection/hw01_drone_detection/docs/ARCHITECTURE.md) · [Метрики](https://github.com/drema3-4/applied-machine-learning/blob/hw01-drone-detection/hw01_drone_detection/results/summary.csv) |
-| 2 | [Оценка ответов технической поддержки](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/README.md) | [Критерии](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/RUBRIC.md) · [Контрольные диалоги](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/CONTROL.md) · [Ноутбук](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/analysis.ipynb) |
+| 2 | [Агрегация асессорских оценок](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/README.md) | [Отчёт](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/REPORT.md) · [Реализация](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/aggregation.py) · [Метрики](https://github.com/drema3-4/applied-machine-learning/blob/hw02-assessor-aggregation/hw02_assessor_aggregation/results/metrics.csv) |
 | 3 | [Квантизация векторов](https://github.com/drema3-4/applied-machine-learning/blob/hw03-quantization/hw03_quantization/README.md) | [Ноутбук с результатами](https://github.com/drema3-4/applied-machine-learning/blob/hw03-quantization/hw03_quantization/quantization.ipynb) · [Метрики](https://github.com/drema3-4/applied-machine-learning/blob/hw03-quantization/hw03_quantization/results.csv) |
 | 4 | [Разметка книги с помощью LLM](https://github.com/drema3-4/applied-machine-learning/blob/hw04-llm-ner/hw04_llm_ner/README.md) | [Отчёт](https://github.com/drema3-4/applied-machine-learning/blob/hw04-llm-ner/hw04_llm_ner/REPORT.md) · [Бенчмарк](https://github.com/drema3-4/applied-machine-learning/blob/hw04-llm-ner/hw04_llm_ner/benchmark.jsonl) · [Метрики](https://github.com/drema3-4/applied-machine-learning/blob/hw04-llm-ner/hw04_llm_ner/results/metrics.csv) |
 
@@ -15,9 +15,9 @@
 
 [Результаты восьми запусков на Google Диске](https://drive.google.com/file/d/1Yl0v_JcAGpyAMPr1N0zEaxRxlA_YJQtZ/view?usp=sharing) · ZIP, 1,44 ГБ. Распакуйте архив и откройте `REPORT.html`.
 
-## ДЗ №2. Оценка ответов технической поддержки
+## ДЗ №2. Агрегация асессорских оценок
 
-Подготовить сценарии диалогов, критерии оценки и контрольные примеры. Собрать независимые оценки пяти асессоров и проверить, насколько они согласны друг с другом. Сравнить голосование большинством, взвешенное голосование и метод Дауида — Скина на примерах с известным ответом. Разобрать случаи, в которых оценки расходятся.
+Сгенерировать или найти датасет асессорских оценок. Посчитать статистики и объяснить, чем данные похожи на реальные. Применить три метода агрегации — Majority Vote, Weighted Majority Vote и Dawid–Skene. Измерить качество и сделать выводы.
 
 ## ДЗ №3. Квантизация векторов
 
