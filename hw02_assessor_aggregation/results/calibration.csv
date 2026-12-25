@@ -1,0 +1,5 @@
+method,test_items,expected_hits,expected_accuracy
+MV,640,575.5,0.89921875
+WMV,640,593.0,0.9265625
+DS,640,599.0,0.9359375
+WMV_control,640,595.0,0.9296875

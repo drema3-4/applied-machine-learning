@@ -1,0 +1,13 @@
+statistic,value
+tasks,800
+workers,164
+votes,8000
+gold_positives,400
+positive_votes,4581
+individual_accuracy,0.729125
+median_worker_accuracy,0.85
+false_positive_votes,1374
+false_negative_votes,793
+agreement,0.6286944444444444
+chance_agreement,0.51054878125
+fleiss_kappa,0.24138393913120565
